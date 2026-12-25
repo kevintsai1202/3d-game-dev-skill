@@ -4,7 +4,7 @@
 形容詞，翻譯成 20 個遊戲工業概念並實作——使用者不用先學術語，
 AI 自己對症下藥。
 
-## 四層 20 個概念
+## 五層 24 個概念
 
 1. **光影與質感**（消除塑膠感）：HDRI/IBL、Contact Shadows、
    Triplanar Mapping、Exponential Height Fog、ACES＋LUT 調色
@@ -15,10 +15,12 @@ AI 自己對症下藥。
    Camera、Dynamic FOV、Diegetic UI
 4. **底層與效能**：Fixed Timestep、GPU Instancing、Object Pooling、
    Spatial Partitioning、Procedural Audio Synthesis
+5. **角色資產生產**：動漫角色轉 3D——參考圖先行、分件建模與墨線、
+   品質門檻提示、長跑 Agent 管理
 
 ## 內容
 
-- `SKILL.md` — 技能主文件：核心原則、症狀診斷表、20 個概念的
+- `SKILL.md` — 技能主文件：核心原則、症狀診斷表、24 個概念的
   用途／做法／參數／坑、標準工作流程、萬用升級 Prompt、驗收清單
 
 ## 使用方式
@@ -36,6 +38,8 @@ AI 自己對症下藥。
 
 ## 來源
 
-20 個概念清單整理自 @prompt_case 2026-12-25 的 Threads 貼文：
+前 20 個概念整理自 @prompt_case 2026-12-25 的 Threads 貼文：
 https://www.threads.com/@prompt_case/post/DhXpj52penh
+第五層整理自 Ryan Tsai（@rt2026mech）的貼文與免費指南：
+https://ryantsai.gumroad.com/l/anime-character-to-3d
 診斷表、工作流程與參數建議為凱文大叔依實作經驗補充。
